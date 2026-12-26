@@ -1,5 +1,7 @@
-👋 Hi, I’m @the-rooster
+👋 Hi, I’m Andrew Culberson, a software engineer currently working at TELUS.
 
-Currently working on a cool party game 🥳
+I create AI platforms, primarily https://gizmos.run and https://https://ai-consortium.com/ 's Agentic Control Plane
 
-📫 How to reach me: andrewmjculberson@gmail.com
+I work on a number of side projects, including https://friendzi.xyz
+
+Check out my blog at https://culberson.io :D
